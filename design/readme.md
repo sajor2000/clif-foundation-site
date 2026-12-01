@@ -12,7 +12,7 @@ Visual and content system for the **CLIF Foundation** website: a nonprofit that 
 ## Factual boundaries (must hold in every artifact)
 - Programs, board directors, and officer roles are published as current. Do not label them “proposed”.
 - Credit research to the CLIF Consortium and original investigators; link to the original source.
-- Legal status (confirmed): Illinois nonprofit corporation, EIN issued, 501(c)(3) application pending. Say exactly that. Never claim tax-exempt status or deductibility until the IRS determination letter is posted.
+- Legal status (confirmed): Illinois nonprofit corporation, EIN issued, applying for 501(c)(3) recognition (Form 1023 not yet filed; do not say "pending"). Say exactly that. Never claim tax-exempt status or deductibility until the IRS determination letter is posted.
 - Do not invent biographies, partnerships, funding commitments, or impact statistics.
 - Data schematics are simplified concepts for donors. For users of CLIF or mCIDE, link to clif-icu.com, which owns the specification and documentation; do not reproduce it.
 - Giving is by inquiry to **info@clificufoundation.org** — no payment checkout.
