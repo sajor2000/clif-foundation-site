@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: "%s · CLIF Foundation",
   },
   description:
-    `An Illinois nonprofit helping more organizations use the Common Longitudinal ICU data Format (CLIF). ${IRS_STATUS_SHORT}.`,
+    `An Illinois nonprofit helping more organizations use the Common Longitudinal ICU data Format (CLIF), ${IRS_STATUS_SHORT}.`,
   applicationName: SITE_NAME,
   openGraph: {
     type: "website",

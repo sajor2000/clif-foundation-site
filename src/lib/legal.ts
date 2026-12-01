@@ -6,9 +6,9 @@
 
 /**
  * IRS recognition stage. Keep this sentence accurate: change it only when the
- * board confirms the stage (e.g. the application is filed, or a determination
- * letter arrives). An EIN is not evidence of tax exemption.
+ * board confirms the stage (e.g. Form 1023 is filed, or a determination letter
+ * arrives). Form 1023 has not been filed yet, so do not say "pending". An EIN is not evidence of tax exemption.
  */
-export const IRS_STATUS_SHORT = "501(c)(3) application pending";
+export const IRS_STATUS_SHORT = "applying for 501(c)(3) recognition";
 export const IRS_STATUS =
-  "Its application for IRS recognition under section 501(c)(3) is pending.";
+  "It is applying for IRS recognition under section 501(c)(3).";

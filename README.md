@@ -1,6 +1,6 @@
 # CLIF Foundation website
 
-Public site for the CLIF Foundation (Illinois nonprofit; 501(c)(3) pending), plus a **private board portal** at `/portal` (Clerk + Convex). Design system lives in `design/` (reference kit). Stack: **Next.js App Router**, **TypeScript**, **Tailwind**, **Effect 4**, **Clerk**, **Convex**. Online giving uses **Givebutter** on `/support`.
+Public site for the CLIF Foundation (Illinois nonprofit; applying for 501(c)(3) recognition), plus a **private board portal** at `/portal` (Clerk + Convex). Design system lives in `design/` (reference kit). Stack: **Next.js App Router**, **TypeScript**, **Tailwind**, **Effect 4**, **Clerk**, **Convex**. Online giving uses **Givebutter** on `/support`.
 
 ## Local development
 
@@ -129,4 +129,4 @@ npx impeccable install
 
 ## Legal copy bounds
 
-Say exactly: Illinois nonprofit corporation, EIN issued, 501(c)(3) application pending. Do not claim deductibility until the IRS determination letter is posted.
+Say exactly: Illinois nonprofit corporation, EIN issued, applying for 501(c)(3) recognition (Form 1023 not yet filed; do not say "pending"). Do not claim deductibility until the IRS determination letter is posted.

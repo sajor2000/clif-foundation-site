@@ -17,7 +17,7 @@ import { IRS_STATUS, IRS_STATUS_SHORT } from "@/lib/legal";
 export const metadata: Metadata = pageMetadata({
   title: "Support",
   description:
-    `Support CLIF Foundation with a secure online gift through Givebutter, or email an inquiry. Illinois nonprofit corporation. ${IRS_STATUS_SHORT}.`,
+    `Support CLIF Foundation with a secure online gift through Givebutter, or email an inquiry. Illinois nonprofit corporation ${IRS_STATUS_SHORT}.`,
   path: "/support",
 });
 

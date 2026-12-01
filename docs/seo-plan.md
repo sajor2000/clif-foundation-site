@@ -6,7 +6,7 @@ Status: proposal (October 2026). Owner: site maintainers. Production URL:
 This plan is bound by `PRODUCT.md` and `DESIGN.md`:
 
 - Never claim 501(c)(3) status or tax-deductibility until the IRS
-  determination letter is posted. The application is pending.
+  determination letter is posted. Form 1023 has not been filed yet: say "applying for 501(c)(3) recognition", never "pending".
 - Never invent partnerships, impact statistics, biographies or funding.
 - The Foundation is distinct from the CLIF Consortium (<https://clif-icu.com/>).
   Research and the specification belong to the Consortium.
@@ -102,7 +102,7 @@ appear only where the existing copy already says them naturally.
 | `/our-work` | CLIF implementation support; EHR to CLIF conversion (ETL) | critical care data science education; open-source ICU data tools | Informational / commercial-investigation (health-system data teams) | Programs link to Consortium resources |
 | `/research` | federated ICU research; CLIF publications | critical care EHR research; multicenter ICU data | Informational | Credit Consortium and investigators; link out |
 | `/board` | CLIF Foundation board | — | Navigational / trust | E-E-A-T: real people, real roles (already present) |
-| `/support` | donate critical care data science nonprofit; support CLIF | ICU research nonprofit giving | Transactional | Must say "501(c)(3) application pending"; never "tax-deductible" |
+| `/support` | donate critical care data science nonprofit; support CLIF | ICU research nonprofit giving | Transactional | Must say "applying for 501(c)(3) recognition"; never "tax-deductible" |
 
 ## (c) Content plan
 
@@ -131,7 +131,7 @@ appear only where the existing copy already says them naturally.
 | Board members add the Foundation to ORCID (Employment/Service → "CLIF Foundation, board member") and institutional profile pages | Each director | Now | Only real roles; no implied institutional endorsement |
 | Mention the Foundation in author disclosures / acknowledgements only where it actually funded or supported work | Investigators | Ongoing | Never retro-fit |
 | LinkedIn organization page for the Foundation | Board | Now | Then add its URL to JSON-LD `sameAs` |
-| Candid (GuideStar) profile | Board | Now | Candid lists organizations with an EIN; keep status field "501(c)(3) pending" until determined |
+| Candid (GuideStar) profile | Board | Now | Candid lists organizations with an EIN; keep status field "applying for 501(c)(3) recognition" until determined |
 | Wikidata item for the Foundation | Board | After LinkedIn/Candid exist | Requires independent references; do not create without them |
 | Nonprofit directories (e.g., charity navigators, state registries) | Board | **After** IRS determination | Many require 501(c)(3) status |
 | Google for Nonprofits → Google Ad Grants | Board | **After** determination letter | Google for Nonprofits requires a charitable organization in good standing under the country's eligibility rules (in the US, 501(c)(3) status), verified by a Google verification partner; hospitals and healthcare organizations are excluded, so describe the Foundation accurately as a nonprofit supporting a data standard. Ad Grants adds website-quality requirements (HTTPS, substantial unique content, clear mission). See <https://www.google.com/nonprofits/eligibility/> and <https://www.google.com/grants/> |
